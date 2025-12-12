@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Espresso Café | Drinks</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="page logged-out">
+  <header class="topbar">
+    <div class="logo-wrap">
+      <div class="logo-mark"></div>
+      <div>
+        <p class="logo-sub">Menu</p>
+        <h1 class="logo-title">Espresso Café</h1>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="home.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="drinks.html" class="nav-link active">Drinks</a>
+      <button id="logoutBtn" class="btn ghost small" data-protected>Logout</button>
+    </nav>
+  </header>
+
+  <main data-protected>
+    <section class="panel">
+      <div class="panel-header">
+        <h3>Order your favorite drinks</h3>
+        <p class="muted">Login first, then pick any drink. Orders are saved and shown below.</p>
+      </div>
+      <div id="menuGrid" class="grid three gap-lg"></div>
+      <div class="status" id="menuStatus" aria-live="polite"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h3>Your orders</h3>
+        <p class="muted"><code></code></p>
+      </div>
+      <div id="ordersList" class="orders"></div>
+      <div class="status" id="ordersStatus" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Espresso Café • Crafted drinks, cozy vibes.</p>
+  </footer>
+  <script src="scripts.js" defer></script>
+</body>
+
+</html>

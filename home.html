@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Espresso Café</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<!--hero section-->   
+<body class="page logged-out">
+  <header class="hero">
+    <div class="logo-wrap">
+      <div class="logo-mark"></div>
+      <div>
+        <p class="logo-sub">Welcome to</p>
+        <h1 class="logo-title">Espresso Café</h1>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="home.html" class="nav-link active">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="drinks.html" class="nav-link">Drinks</a>
+      <button id="logoutBtn" class="btn ghost small" data-protected>Logout</button>
+    </nav>
+    <div class="hero-content">
+      <div>
+        <p class="eyebrow">Freshly brewed moments</p>
+        <h2 class="headline">Sip the warmth of Espresso Café.</h2>
+        <p class="lede">Modern, cozy, and crafted with care. Order your favorite coffee drinks and keep track of your personal picks.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="drinks.html">Order Drinks</a>
+          <a class="btn ghost" href="#account">Login / Signup</a>
+        </div>
+      </div>
+      <img src="images/espresso.jpeg" alt="Espresso Café barista" class="hero-img">
+    </div>
+  </header>
+<!-- account section  -->
+  <main>
+    <section class="panel" id="account">
+      <div class="panel-header">
+        <h3>Account</h3>
+        <p class="muted">Create an account or log in to place orders.</p>
+      </div>
+      <div class="switcher">
+        <button id="signupTab" class="switch-btn active" data-target="signupForm">Signup</button>
+        <button id="loginTab" class="switch-btn" data-target="loginForm">Login</button>
+      </div>
+<!-- signup form  -->
+      <form id="signupForm" class="form">
+        <div class="field">
+          <label for="signupName">Name</label>
+          <input id="signupName" name="name" type="text" placeholder="Your name" required>
+        </div>
+        <div class="field">
+          <label for="signupPhone">Phone</label>
+          <input id="signupPhone" name="phone" type="tel" placeholder="01x-xxx-xxxx" required>
+        </div>
+        <div class="field">
+          <label for="signupPassword">Password</label>
+          <input id="signupPassword" name="password" type="password" placeholder="••••" required>
+        </div>
+        <button class="btn primary" type="submit">Create account</button>
+        <p class="form-note">If you already signed up before, we’ll switch you to login automatically.</p>
+      </form>
+<!-- login form  -->
+      <form id="loginForm" class="form hidden">
+        <div class="field">
+          <label for="loginPhone">Phone</label>
+          <input id="loginPhone" name="phone" type="tel" placeholder="01x-xxx-xxxx" required>
+        </div>
+        <div class="field">
+          <label for="loginPassword">Password</label>
+          <input id="loginPassword" name="password" type="password" placeholder="••••" required>
+        </div>
+        <button class="btn primary" type="submit">Login</button>
+        <p class="form-note">Logged in users can order drinks and view their order history.</p>
+      </form>
+
+      <div class="status" id="authStatus" aria-live="polite"></div>
+    </section>
+<!-- features section  -->
+    <section class="panel" data-protected>
+      <div class="panel-header">
+        <h3>Why Espresso Café?</h3>
+        <p class="muted">Calm, modern, and crafted for coffee lovers.</p>
+      </div>
+      <div class="grid three">
+        <article class="card">
+          <img src="images/SpecialtyBeans.jpeg" alt="Coffee beans" class="card-img">
+          <h4>Specialty Beans</h4>
+          <p>Curated blends roasted to perfection for a rich, balanced taste.</p>
+        </article>
+        <article class="card">
+          <img src="images/BaristaCraft.jpg" alt="Barista" class="card-img">
+          <h4>Barista Craft</h4>
+          <p>Our baristas pour every cup with care for smooth, layered flavors.</p>
+        </article>
+        <article class="card">
+          <img src="images/CozySpaces.jpeg" alt="Relaxing space" class="card-img">
+          <h4>Cozy Spaces</h4>
+          <p>Beige and coffee-brown interiors for tranquil work or catch-ups.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made with warmth by Espresso Café. Visit the <a href="drinks.html">Drinks</a> page to start ordering.</p>
+  </footer>
+  <script src="scripts.js" defer></script>
+</body>
+</html>
+
